@@ -12,7 +12,7 @@
       "sentAt": "2026-11-22T19:10:49.303Z",
       "externalLink": "https://www.instagram.com/p/DgDhl-JF1b-/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.515Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.155Z",
       "metrics": [
         {
           "type": "reactions",
@@ -121,7 +121,7 @@
       "sentAt": "2026-11-23T19:15:52.376Z",
       "externalLink": "https://www.instagram.com/p/DgGG-JyFzcI/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.515Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.104Z",
       "metrics": [
         {
           "type": "reactions",
@@ -234,7 +234,7 @@
       "sentAt": "2026-11-24T19:16:06.815Z",
       "externalLink": "https://www.instagram.com/p/DgIrytNF6G_/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.515Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.142Z",
       "metrics": [
         {
           "type": "reactions",
@@ -347,7 +347,7 @@
       "sentAt": "2026-11-25T19:15:49.123Z",
       "externalLink": "https://www.instagram.com/reel/DgLQgt1PF5Z/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.515Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.130Z",
       "metrics": [
         {
           "type": "reactions",
@@ -465,7 +465,7 @@
       "sentAt": "2026-11-26T19:15:47.513Z",
       "externalLink": "https://www.instagram.com/reel/DgN1S6uRkHV/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.514Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.166Z",
       "metrics": [
         {
           "type": "reactions",
@@ -583,7 +583,7 @@
       "sentAt": "2026-11-27T19:15:35.346Z",
       "externalLink": "https://www.instagram.com/p/DgQaHegDCtK/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.514Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.132Z",
       "metrics": [
         {
           "type": "reactions",
@@ -688,13 +688,13 @@
       "queue_id": "dawnrise01",
       "family": "ritual",
       "platform": "instagram",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-11-28T19:15:00.000Z",
       "id": "6b033ca9cc364169c17a1334",
       "channelId": "6b0337c98541f09ecb681a8b",
       "text": "A softer start to darker mornings.\n\nDawnRise combines sunrise-style lighting, a digital clock display and colourful ambient light. This selected model is USB-powered.\n\nSave this for your next quiet evening.\nExplore DawnRise: link in bio.\n\n#Solacen #EveningRoutine #DawnRise",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-11-28T19:15:55.648Z",
+      "externalLink": "https://www.instagram.com/p/DgS-83eJU7p/",
       "schedulingType": "automatic",
       "metricsUpdatedAt": "2026-11-22T19:04:09.503Z",
       "metrics": null,
@@ -706,15 +706,15 @@
       "queue_id": "dawnrise01",
       "family": "ritual",
       "platform": "facebook",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-11-28T19:35:00.000Z",
       "id": "6b033d0dc72676f5e9525482",
       "channelId": "6b033c308541f09ecb6897b8",
       "text": "A softer start to darker mornings.\n\nDawnRise combines sunrise-style lighting, a digital clock display and colourful ambient light. This selected model is USB-powered.\n\nWhat would you add to your evening corner?\nExplore DawnRise: https://solacen.store/products/solacen-dawnrise-sunrise-alarm-clock?utm_source=facebook&utm_medium=organic_social&utm_campaign=solacen_organic_2026&utm_content=dawnrise01&variant=49933785891054",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-11-28T19:35:09.268Z",
+      "externalLink": "https://www.facebook.com/122123202141501800/posts/122124948825501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-22T19:05:49.608Z",
+      "metricsUpdatedAt": "2026-11-28T19:36:12.951Z",
       "metrics": [
         {
           "type": "reactions",
@@ -840,7 +840,7 @@
       "sentAt": "2026-11-23T13:15:35.903Z",
       "externalLink": "https://www.instagram.com/p/DgFdvdFlynu/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.515Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.110Z",
       "metrics": [
         {
           "type": "reactions",
@@ -949,7 +949,7 @@
       "sentAt": "2026-11-23T23:15:31.548Z",
       "externalLink": "https://www.instagram.com/p/DgGiZMwjDfg/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.515Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.135Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1058,7 +1058,7 @@
       "sentAt": "2026-11-24T02:15:30.697Z",
       "externalLink": "https://www.instagram.com/p/DgG2_jNDFq2/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.515Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.099Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1167,7 +1167,7 @@
       "sentAt": "2026-11-24T13:15:49.185Z",
       "externalLink": "https://www.instagram.com/p/DgICjwUFzIG/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.515Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.119Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1276,7 +1276,7 @@
       "sentAt": "2026-11-24T23:15:31.863Z",
       "externalLink": "https://www.instagram.com/p/DgJHMSVjODd/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.515Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.093Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1385,7 +1385,7 @@
       "sentAt": "2026-11-25T02:15:38.424Z",
       "externalLink": "https://www.instagram.com/p/DgJbzYHpTkA/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.515Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.162Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1494,7 +1494,7 @@
       "sentAt": "2026-11-25T13:15:53.373Z",
       "externalLink": "https://www.instagram.com/p/DgKnWr0l9ro/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.515Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.123Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1603,7 +1603,7 @@
       "sentAt": "2026-11-25T23:15:46.092Z",
       "externalLink": "https://www.instagram.com/p/DgLsAsoJQX6/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.515Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.114Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1712,7 +1712,7 @@
       "sentAt": "2026-11-26T02:15:37.693Z",
       "externalLink": "https://www.instagram.com/p/DgMAmKPjZtj/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.514Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.157Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1821,7 +1821,7 @@
       "sentAt": "2026-11-26T13:15:41.692Z",
       "externalLink": "https://www.instagram.com/p/DgNMI1BF1yt/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.514Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.177Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1930,7 +1930,7 @@
       "sentAt": "2026-11-26T23:15:38.130Z",
       "externalLink": "https://www.instagram.com/p/DgOQysbGpmX/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.514Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.181Z",
       "metrics": [
         {
           "type": "reactions",
@@ -2039,7 +2039,7 @@
       "sentAt": "2026-11-27T02:15:39.499Z",
       "externalLink": "https://www.instagram.com/p/DgOlZbljJCE/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.514Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.169Z",
       "metrics": [
         {
           "type": "reactions",
@@ -2148,7 +2148,7 @@
       "sentAt": "2026-11-27T13:15:40.927Z",
       "externalLink": "https://www.instagram.com/p/DgPw7TFlO_3/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.514Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.116Z",
       "metrics": [
         {
           "type": "reactions",
@@ -2257,7 +2257,7 @@
       "sentAt": "2026-11-27T23:15:38.152Z",
       "externalLink": "https://www.instagram.com/p/DgQ1lVaDbiF/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.514Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.153Z",
       "metrics": [
         {
           "type": "reactions",
@@ -2366,7 +2366,7 @@
       "sentAt": "2026-11-28T02:15:31.657Z",
       "externalLink": "https://www.instagram.com/p/DgRKLZRlFLW/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-28T12:46:34.514Z",
+      "metricsUpdatedAt": "2026-11-28T18:52:05.148Z",
       "metrics": [
         {
           "type": "reactions",
@@ -2475,8 +2475,49 @@
       "sentAt": "2026-11-28T13:15:31.099Z",
       "externalLink": "https://www.instagram.com/p/DgSVs1epfQ_/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-26T18:24:50.746Z",
-      "metrics": null,
+      "metricsUpdatedAt": "2026-11-28T18:52:05.097Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "views",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "saves",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "follows",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
       "error": null
     },
     "0a839567865c7a138228c5c755b4ef901fbba85522a56b3a281d51a5d370ae23": {
@@ -2535,13 +2576,13 @@
       "queue_id": "d06_evening_lumarest",
       "family": "evening_features",
       "platform": "instagram",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-11-28T23:15:00.000Z",
       "id": "6b090ec0e94385a8fd756105",
       "channelId": "6b0337c98541f09ecb681a8b",
       "text": "A little more intention in your skincare ritual.\n\nMake room for a corner that feels like yours.\n\nLumaRest offers a face mask or a separate face-and-neck set. The panels connect to a controller by cable. Check kit contents, instructions and destination availability before ordering.\n\nSee the product details through our profile.\nExplore LumaRest: link in bio.\n\n#Solacen #EveningRoutine #LumaRest",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-11-28T23:15:28.728Z",
+      "externalLink": "https://www.instagram.com/p/DgTaXgJDHpV/",
       "schedulingType": "automatic",
       "metricsUpdatedAt": "2026-11-27T05:01:52.843Z",
       "metrics": null,
@@ -2551,15 +2592,15 @@
       "queue_id": "d06_evening_lumarest",
       "family": "evening_features",
       "platform": "facebook",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-11-28T23:35:00.000Z",
       "id": "6b090ec1049983dcfb8c0661",
       "channelId": "6b033c308541f09ecb6897b8",
       "text": "A little more intention in your skincare ritual.\n\nMake room for a corner that feels like yours.\n\nLumaRest offers a face mask or a separate face-and-neck set. The panels connect to a controller by cable. Check kit contents, instructions and destination availability before ordering.\n\nFind the details before choosing your setup.\nExplore LumaRest: https://solacen.store/products/photon-therapy-led-facial-mask-with-neck-care?utm_source=facebook&utm_medium=organic_social&utm_campaign=solacen_organic_2026&utm_content=d06_evening_lumarest&variant=49599480234222",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-11-28T23:35:08.120Z",
+      "externalLink": "https://www.facebook.com/122123202141501800/posts/122124983673501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-27T05:01:53.583Z",
+      "metricsUpdatedAt": "2026-11-28T23:36:10.305Z",
       "metrics": [
         {
           "type": "reactions",
@@ -2603,13 +2644,13 @@
       "queue_id": "d06_night_nocturne",
       "family": "night_features",
       "platform": "instagram",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-11-29T02:15:00.000Z",
       "id": "6b090ec2658222306ce2dac0",
       "channelId": "6b0337c98541f09ecb681a8b",
       "text": "One sleep mask. Your favourite audio.\n\nChoose the atmosphere that feels comfortable to you.\n\nNocturne combines a contoured sleep mask with integrated stereo speakers and Bluetooth connection. It is a different product from the heated SootheSight massager.\n\nSee the product details through our profile.\nExplore Nocturne: link in bio.\n\n#Solacen #EveningRoutine #Nocturne",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-11-29T02:15:26.864Z",
+      "externalLink": "https://www.instagram.com/p/DgTu9h8DB7a/",
       "schedulingType": "automatic",
       "metricsUpdatedAt": "2026-11-27T05:01:54.422Z",
       "metrics": null,
@@ -2619,15 +2660,15 @@
       "queue_id": "d06_night_nocturne",
       "family": "night_features",
       "platform": "facebook",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-11-29T02:35:00.000Z",
       "id": "6b090ec2049983dcfb8c0698",
       "channelId": "6b033c308541f09ecb6897b8",
       "text": "One sleep mask. Your favourite audio.\n\nChoose the atmosphere that feels comfortable to you.\n\nNocturne combines a contoured sleep mask with integrated stereo speakers and Bluetooth connection. It is a different product from the heated SootheSight massager.\n\nFind the details before choosing your setup.\nExplore Nocturne: https://solacen.store/products/3d-stereo-sleep-mask-with-bluetooth-headphones?utm_source=facebook&utm_medium=organic_social&utm_campaign=solacen_organic_2026&utm_content=d06_night_nocturne&variant=49572439032046",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-11-29T02:35:06.747Z",
+      "externalLink": "https://www.facebook.com/122123202141501800/posts/122125005435501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-27T05:01:54.804Z",
+      "metricsUpdatedAt": "2026-11-29T02:36:09.323Z",
       "metrics": [
         {
           "type": "reactions",
@@ -3074,8 +3115,212 @@
         }
       ],
       "error": null
+    },
+    "45e9876f571d14eda877521e4c03865aa27ea3e6a6a954e37de4d0e951eeea57": {
+      "queue_id": "d08_night_lumanest",
+      "family": "night_lifestyle",
+      "platform": "instagram",
+      "status": "scheduled",
+      "dueAt": "2026-12-01T02:15:00.000Z",
+      "id": "6b0b9f99c2c05b6cf4c56909",
+      "channelId": "6b0337c98541f09ecb681a8b",
+      "text": "A little sound. A softer glow.\n\nChoose the atmosphere that feels comfortable to you.\n\nLumaNest combines ten built-in sounds with colourful light and 15, 30 or 60-minute timers. The selected Q2 version has on-device controls, with no remote.\n\nExplore the selected version through our profile.\nExplore LumaNest: link in bio.\n\n#Solacen #EveningRoutine #LumaNest",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-11-29T03:44:25.128Z",
+      "metrics": null,
+      "error": null
+    },
+    "b0ef17e4bab7e2827c4a9c21d5f405100218acc17520218374981fd3a8ec8a2e": {
+      "queue_id": "d08_night_lumanest",
+      "family": "night_lifestyle",
+      "platform": "facebook",
+      "status": "scheduled",
+      "dueAt": "2026-12-01T02:35:00.000Z",
+      "id": "6b0b9f9964285fb3375d99a8",
+      "channelId": "6b033c308541f09ecb6897b8",
+      "text": "A little sound. A softer glow.\n\nChoose the atmosphere that feels comfortable to you.\n\nLumaNest combines ten built-in sounds with colourful light and 15, 30 or 60-minute timers. The selected Q2 version has on-device controls, with no remote.\n\nExplore the current product information.\nExplore LumaNest: https://solacen.store/products/colorful-light-sleep-sound-machine-with-white-noise?utm_source=facebook&utm_medium=organic_social&utm_campaign=solacen_organic_2026&utm_content=d08_night_lumanest&variant=49572436312302",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-11-29T03:44:25.429Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "impressions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "clicks",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
+      "error": null
+    },
+    "c6d425890d1a4b09da5b324ff5ec64e6aa85012e98b2c7e6482620f6c0d594e0": {
+      "queue_id": "d09_morning_quietweight",
+      "family": "morning_ritual",
+      "platform": "instagram",
+      "status": "scheduled",
+      "dueAt": "2026-12-01T13:15:00.000Z",
+      "id": "6b0b9f995d4376bde3ff4efd",
+      "channelId": "6b0337c98541f09ecb681a8b",
+      "text": "A pause with a gently weighted feel.\n\nKeep a little space before the day gets busy.\n\nQuietWeight combines a gently weighted design with light-blocking coverage. Keep it close for a quiet break; follow the care instructions.\n\nSave this idea for your own routine.\nExplore QuietWeight: link in bio.\n\n#Solacen #EveningRoutine #QuietWeight",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-11-29T03:44:25.886Z",
+      "metrics": null,
+      "error": null
+    },
+    "877e850454338de77361b626e364fb595cca20125534e6a1a9c5dd9fc027b348": {
+      "queue_id": "d09_morning_quietweight",
+      "family": "morning_ritual",
+      "platform": "facebook",
+      "status": "scheduled",
+      "dueAt": "2026-12-01T13:35:00.000Z",
+      "id": "6b0b9f9a5d4376bde3ff4f28",
+      "channelId": "6b033c308541f09ecb6897b8",
+      "text": "A pause with a gently weighted feel.\n\nKeep a little space before the day gets busy.\n\nQuietWeight combines a gently weighted design with light-blocking coverage. Keep it close for a quiet break; follow the care instructions.\n\nSee the features and selected version.\nExplore QuietWeight: https://solacen.store/products/gravity-eye-mask-for-sleep-and-relaxation?utm_source=facebook&utm_medium=organic_social&utm_campaign=solacen_organic_2026&utm_content=d09_morning_quietweight&variant=49572435296494",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-11-29T03:44:26.148Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "impressions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "clicks",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
+      "error": null
+    },
+    "c4a53effa191fd5316b487b39973371108237ab498e9611aa6c15ec1cb64c7da": {
+      "queue_id": "s5o05",
+      "family": "gift",
+      "platform": "instagram",
+      "status": "scheduled",
+      "dueAt": "2026-12-01T19:15:00.000Z",
+      "id": "6b0b9f9a1a50ad40508ea77b",
+      "channelId": "6b0337c98541f09ecb681a8b",
+      "text": "The evening pairing, explained.\n\nEligible SootheSight S5, S6 and S7 models come with one complimentary StillNight mask when both items are in your cart. S3 is excluded. Other discounts cannot be combined.\n\nChoose your massager and mask colour on the product page.\nExplore S5: link in bio.\n\n#Solacen #EveningRoutine #SootheSight",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-11-29T03:44:26.674Z",
+      "metrics": null,
+      "error": null
+    },
+    "ce5ffd6fc0e1bfde7b056473d0d6f114d21bca5a15489419b4752ea932fa5966": {
+      "queue_id": "s5o05",
+      "family": "gift",
+      "platform": "facebook",
+      "status": "scheduled",
+      "dueAt": "2026-12-01T19:35:00.000Z",
+      "id": "6b0b9f9a6deb64435100c2aa",
+      "channelId": "6b033c308541f09ecb6897b8",
+      "text": "The evening pairing, explained.\n\nEligible SootheSight S5, S6 and S7 models come with one complimentary StillNight mask when both items are in your cart. S3 is excluded. Other discounts cannot be combined.\n\nUse Add massager + free mask on the page so both items enter your cart.\n\nExplore S5: https://solacen.store/products/bluetooth-eye-massager-with-heat-therapy?utm_source=facebook&utm_medium=organic_social&utm_campaign=solacen_organic_2026&utm_content=s5o05&variant=49549901398254",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-11-29T03:44:26.907Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "impressions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "clicks",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
+      "error": null
     }
   },
   "alerts": [],
-  "last_run_utc": "2026-11-28T16:52:21.073366+00:00"
+  "last_run_utc": "2026-11-29T03:44:24.377936+00:00"
 }
