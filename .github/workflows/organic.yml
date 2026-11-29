@@ -32,6 +32,12 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: python publisher.py --write
+      - name: Schedule the approved seven-day batch
+        id: approved_week
+        continue-on-error: true
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python publish_approved_week.py --write
       - name: Summarize available organic evidence
         if: always()
         run: python feedback.py
@@ -40,11 +46,11 @@ jobs:
         run: |
           git config user.name 'Solacen organic automation'
           git config user.email 'automation@users.noreply.github.com'
-          git add state/
+          git add state/ approved-week/
           if ! git diff --cached --quiet; then
             git commit -m 'Record organic publishing results'
             git push
           fi
       - name: Surface failure after preserving state
-        if: steps.publish.outcome == 'failure'
+        if: steps.publish.outcome == 'failure' || steps.approved_week.outcome == 'failure'
         run: exit 1
