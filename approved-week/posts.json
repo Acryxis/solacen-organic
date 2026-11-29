@@ -1,0 +1,282 @@
+[
+  {
+    "id": "01",
+    "day": 1,
+    "slot": "Morning",
+    "product": "pageglow",
+    "hook": "The big light can stay off.",
+    "caption": "Clip the light to the book and aim it at the page.",
+    "angle": "Bedtime reading",
+    "file": "assets/01.jpg"
+  },
+  {
+    "id": "02",
+    "day": 1,
+    "slot": "Afternoon",
+    "product": "quietweight",
+    "hook": "Packing for an overnight stay?",
+    "caption": "Put your eye mask in the outside pocket so it is easy to find.",
+    "angle": "Travel packing",
+    "file": "assets/02.jpg"
+  },
+  {
+    "id": "03",
+    "day": 1,
+    "slot": "Evening",
+    "product": "emberglow",
+    "hook": "Which light stays on last?",
+    "caption": "Try turning off the overhead light and leaving one bedside lamp on.",
+    "angle": "Lighting choice",
+    "file": "assets/03.jpg"
+  },
+  {
+    "id": "04",
+    "day": 1,
+    "slot": "Night",
+    "product": "none",
+    "hook": "A stopping point for tonight",
+    "caption": "Write down the first thing you need to do tomorrow. Then close the notebook.",
+    "angle": "Tomorrow list",
+    "file": "assets/04.jpg"
+  },
+  {
+    "id": "05",
+    "day": 2,
+    "slot": "Morning",
+    "product": "dawnrise",
+    "hook": "What is your first light of the day?",
+    "caption": "DawnRise brings a clock and sunrise-style light together on the nightstand.",
+    "angle": "Morning setup",
+    "file": "assets/05.jpg"
+  },
+  {
+    "id": "06",
+    "day": 2,
+    "slot": "Afternoon",
+    "product": "easeknead",
+    "hook": "Try the gentlest setting first",
+    "caption": "EaseKnead has four levels. Start low and see which feels comfortable.",
+    "angle": "Controls",
+    "file": "assets/06.jpg"
+  },
+  {
+    "id": "07",
+    "day": 2,
+    "slot": "Evening",
+    "product": "none",
+    "hook": "What would you leave on the nightstand?",
+    "caption": "A book and a glass of water would make my shortlist. What makes yours?",
+    "angle": "Conversation",
+    "file": "assets/07.jpg"
+  },
+  {
+    "id": "08",
+    "day": 2,
+    "slot": "Night",
+    "product": "nocturne",
+    "hook": "Rain sounds or an audiobook?",
+    "caption": "Nocturne has Bluetooth speakers in the mask. Pick the audio you want to end the day with.",
+    "angle": "Audio choice",
+    "file": "assets/08.jpg"
+  },
+  {
+    "id": "09",
+    "day": 3,
+    "slot": "Morning",
+    "product": "lumanest",
+    "hook": "Where does your bedside sound come from?",
+    "caption": "LumaNest puts a sound machine and a light in one bedside spot.",
+    "angle": "Nightstand space",
+    "file": "assets/09.jpg"
+  },
+  {
+    "id": "10",
+    "day": 3,
+    "slot": "Afternoon",
+    "product": "stillnight",
+    "hook": "A small gift for a frequent flyer",
+    "caption": "An eye mask is easy to tuck into a carry-on with the essentials.",
+    "angle": "Gift idea",
+    "file": "assets/10.jpg"
+  },
+  {
+    "id": "11",
+    "day": 3,
+    "slot": "Evening",
+    "product": "pageglow",
+    "hook": "Before you turn off the big light",
+    "caption": "Check that the clip is steady, then point the head at the page.",
+    "angle": "Clip placement",
+    "file": "assets/11.jpg"
+  },
+  {
+    "id": "12",
+    "day": 3,
+    "slot": "Night",
+    "product": "none",
+    "hook": "A quieter last ten minutes",
+    "caption": "Set your phone down, choose where to stop reading, and leave a bookmark there.",
+    "angle": "Reading ritual",
+    "file": "assets/12.jpg"
+  },
+  {
+    "id": "13",
+    "day": 4,
+    "slot": "Morning",
+    "product": "none",
+    "hook": "What do you reach for before your phone?",
+    "caption": "Try leaving a book or notebook where you normally charge it.",
+    "angle": "Swap the habit",
+    "file": "assets/13.jpg"
+  },
+  {
+    "id": "14",
+    "day": 4,
+    "slot": "Afternoon",
+    "product": "hushwave",
+    "hook": "The speaker goes under the pillow",
+    "caption": "HushWave is designed for under-pillow listening. Start at a low volume and adjust to taste.",
+    "angle": "Speaker placement",
+    "file": "assets/14.jpg"
+  },
+  {
+    "id": "15",
+    "day": 4,
+    "slot": "Evening",
+    "product": "soothesight",
+    "hook": "Pink, white, or black?",
+    "caption": "Those are the three S5 colour choices. Check that the product selector says S5 before ordering.",
+    "angle": "Variant guide",
+    "file": "assets/15.jpg"
+  },
+  {
+    "id": "16",
+    "day": 4,
+    "slot": "Night",
+    "product": "none",
+    "hook": "What is on your wind-down playlist?",
+    "caption": "One familiar track is enough to start. Which track goes first?",
+    "angle": "Playlist prompt",
+    "file": "assets/16.jpg"
+  },
+  {
+    "id": "17",
+    "day": 5,
+    "slot": "Morning",
+    "product": "none",
+    "hook": "What stays in your bedside drawer?",
+    "caption": "Try storing the little things you need at night in one spot.",
+    "angle": "Bedside organization",
+    "file": "assets/17.jpg"
+  },
+  {
+    "id": "18",
+    "day": 5,
+    "slot": "Afternoon",
+    "product": "quietweight",
+    "hook": "Prefer a gently weighted feel?",
+    "caption": "QuietWeight is a weighted eye mask. Look at the shape and fit before choosing.",
+    "angle": "Feel comparison",
+    "file": "assets/18.jpg"
+  },
+  {
+    "id": "19",
+    "day": 5,
+    "slot": "Evening",
+    "product": "emberglow",
+    "hook": "Amber or red at the bedside?",
+    "caption": "EmberGlow offers warm amber and red options. Check the version for its specific controls.",
+    "angle": "Lamp options",
+    "file": "assets/19.jpg"
+  },
+  {
+    "id": "20",
+    "day": 5,
+    "slot": "Night",
+    "product": "none",
+    "hook": "Try a lamp on the far side of the room",
+    "caption": "Move the light away from your line of sight and see which position you prefer.",
+    "angle": "Room layout tip",
+    "file": "assets/20.jpg"
+  },
+  {
+    "id": "21",
+    "day": 6,
+    "slot": "Morning",
+    "product": "dawnrise",
+    "hook": "One less thing on the nightstand",
+    "caption": "DawnRise combines a digital clock display and sunrise-style lighting in one housing.",
+    "angle": "Clock feature",
+    "file": "assets/21.jpg"
+  },
+  {
+    "id": "22",
+    "day": 6,
+    "slot": "Afternoon",
+    "product": "none",
+    "hook": "The two-book nightstand",
+    "caption": "Keep one easy read and one you already know. Which one would you pick on a tiring day?",
+    "angle": "Reading prompt",
+    "file": "assets/22.jpg"
+  },
+  {
+    "id": "23",
+    "day": 6,
+    "slot": "Evening",
+    "product": "nocturne",
+    "hook": "A mask with its own speakers",
+    "caption": "Nocturne pairs with Bluetooth audio. Check the mask and controls before putting it on.",
+    "angle": "Device feature",
+    "file": "assets/23.jpg"
+  },
+  {
+    "id": "24",
+    "day": 6,
+    "slot": "Night",
+    "product": "none",
+    "hook": "Write down the page number",
+    "caption": "If you always lose your place, put a spare bookmark right where you read.",
+    "angle": "Reading problem",
+    "file": "assets/24.jpg"
+  },
+  {
+    "id": "25",
+    "day": 7,
+    "slot": "Morning",
+    "product": "none",
+    "hook": "The five-minute nightstand reset",
+    "caption": "Put away the loose cables, return the finished book, and leave something you want to read.",
+    "angle": "Weekly reset",
+    "file": "assets/25.jpg"
+  },
+  {
+    "id": "26",
+    "day": 7,
+    "slot": "Afternoon",
+    "product": "easeknead",
+    "hook": "Where would you keep it?",
+    "caption": "EaseKnead is rechargeable and handheld, so you can keep it near the sofa or bedside.",
+    "angle": "Storage and charging",
+    "file": "assets/26.jpg"
+  },
+  {
+    "id": "27",
+    "day": 7,
+    "slot": "Evening",
+    "product": "hushwave",
+    "hook": "A bedtime soundtrack for one",
+    "caption": "Choose a short track, place the speaker under your pillow, and adjust the volume to your liking.",
+    "angle": "How to use",
+    "file": "assets/27.jpg"
+  },
+  {
+    "id": "28",
+    "day": 7,
+    "slot": "Night",
+    "product": "none",
+    "hook": "Pick one thing to try next week",
+    "caption": "A light by the book, a shorter playlist, or the phone across the room. Which feels easiest?",
+    "angle": "Week recap",
+    "file": "assets/28.jpg"
+  }
+]
