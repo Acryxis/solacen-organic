@@ -27,6 +27,7 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Reconcile and refill Buffer
         id: publish
+        if: ${{ vars.SOLACEN_AUTO_PUBLISH == 'true' }}
         continue-on-error: true
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
