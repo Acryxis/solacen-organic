@@ -4,31 +4,72 @@
       "queue_id": "week20261130_01",
       "family": "pageglow",
       "platform": "instagram",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-11-30T13:15:00.000Z",
       "id": "6b0c87373e3c740122e1f7e2",
       "channelId": "6b0337c98541f09ecb681a8b",
       "text": "The big light can stay off.\n\nClip the light to the book and aim it at the page.",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-11-30T13:15:43.604Z",
+      "externalLink": "https://www.instagram.com/p/DgXfVKBFhgT/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-29T20:12:39.277Z",
-      "metrics": null,
+      "metricsUpdatedAt": "2026-11-30T18:52:26.862Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "views",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "saves",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "follows",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
       "error": null
     },
     "625e99054e7a69a4b4be16c6a9d9a059ccd6cd7ee92c8f7b0a6f2b17a43f959a": {
       "queue_id": "week20261130_01",
       "family": "pageglow",
       "platform": "facebook",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-11-30T13:35:00.000Z",
       "id": "6b0c873729c771e720d36ab7",
       "channelId": "6b033c308541f09ecb6897b8",
       "text": "The big light can stay off.\n\nClip the light to the book and aim it at the page.",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-11-30T13:35:06.576Z",
+      "externalLink": "https://www.facebook.com/122123202141501800/posts/122125385565501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-29T20:12:39.508Z",
+      "metricsUpdatedAt": "2026-11-30T13:36:12.032Z",
       "metrics": [
         {
           "type": "reactions",
@@ -72,13 +113,13 @@
       "queue_id": "week20261130_02",
       "family": "quietweight",
       "platform": "instagram",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-11-30T19:15:00.000Z",
       "id": "6b0c8737f3fb62025663244b",
       "channelId": "6b0337c98541f09ecb681a8b",
       "text": "Packing for an overnight stay?\n\nPut your eye mask in the outside pocket so it is easy to find.",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-11-30T19:15:44.324Z",
+      "externalLink": "https://www.instagram.com/p/DgYIh6HDwKF/",
       "schedulingType": "automatic",
       "metricsUpdatedAt": "2026-11-29T20:12:39.844Z",
       "metrics": null,
@@ -88,15 +129,15 @@
       "queue_id": "week20261130_02",
       "family": "quietweight",
       "platform": "facebook",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-11-30T19:35:00.000Z",
       "id": "6b0c8738fdca5b4894fce3d1",
       "channelId": "6b033c308541f09ecb6897b8",
       "text": "Packing for an overnight stay?\n\nPut your eye mask in the outside pocket so it is easy to find.",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-11-30T19:35:07.078Z",
+      "externalLink": "https://www.facebook.com/122123202141501800/posts/122125476387501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-29T20:12:40.027Z",
+      "metricsUpdatedAt": "2026-11-30T19:36:09.894Z",
       "metrics": [
         {
           "type": "reactions",
@@ -679,8 +720,144 @@
         }
       ],
       "error": null
+    },
+    "7159957fab188b1c738e7af2180c41a4505928614872fee42bab7202d586772d": {
+      "queue_id": "week20261130_11",
+      "family": "pageglow",
+      "platform": "instagram",
+      "status": "scheduled",
+      "dueAt": "2026-12-02T23:15:00.000Z",
+      "id": "6b0de98445b218e42c42005c",
+      "channelId": "6b0337c98541f09ecb681a8b",
+      "text": "Before you turn off the big light\n\nCheck that the clip is steady, then point the head at the page.",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-11-30T21:24:20.099Z",
+      "metrics": null,
+      "error": null
+    },
+    "6c855ddc8936b297d98499891bd518bf984873ea8ddf862a5922fe68f19fa2fb": {
+      "queue_id": "week20261130_11",
+      "family": "pageglow",
+      "platform": "facebook",
+      "status": "scheduled",
+      "dueAt": "2026-12-02T23:35:00.000Z",
+      "id": "6b0de984de3b168276160530",
+      "channelId": "6b033c308541f09ecb6897b8",
+      "text": "Before you turn off the big light\n\nCheck that the clip is steady, then point the head at the page.",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-11-30T21:24:20.407Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "impressions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "clicks",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
+      "error": null
+    },
+    "c8c2d98e6ced9a18d45e62c5cc0f774959aec3241144d8a6035bb12a4fc8c4a3": {
+      "queue_id": "week20261130_12",
+      "family": "none",
+      "platform": "instagram",
+      "status": "scheduled",
+      "dueAt": "2026-12-03T02:15:00.000Z",
+      "id": "6b0de984cee9b4d22cfc10ab",
+      "channelId": "6b0337c98541f09ecb681a8b",
+      "text": "A quieter last ten minutes\n\nSet your phone down, choose where to stop reading, and leave a bookmark there.",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-11-30T21:24:20.899Z",
+      "metrics": null,
+      "error": null
+    },
+    "3882e88a07bce827b8d01e57bc07c0daf34b569fd6133098107c018c28aa1882": {
+      "queue_id": "week20261130_12",
+      "family": "none",
+      "platform": "facebook",
+      "status": "scheduled",
+      "dueAt": "2026-12-03T02:35:00.000Z",
+      "id": "6b0de985e0b2b86c89e471a5",
+      "channelId": "6b033c308541f09ecb6897b8",
+      "text": "A quieter last ten minutes\n\nSet your phone down, choose where to stop reading, and leave a bookmark there.",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-11-30T21:24:21.196Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "impressions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "clicks",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
+      "error": null
     }
   },
   "alerts": [],
-  "last_run_utc": "2026-11-30T04:12:30.194413+00:00"
+  "last_run_utc": "2026-11-30T21:24:19.276338+00:00"
 }
