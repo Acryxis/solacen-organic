@@ -12,7 +12,7 @@
       "sentAt": "2026-11-30T13:15:43.604Z",
       "externalLink": "https://www.instagram.com/p/DgXfVKBFhgT/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-30T18:52:26.862Z",
+      "metricsUpdatedAt": "2026-12-01T09:48:06.413Z",
       "metrics": [
         {
           "type": "reactions",
@@ -69,7 +69,7 @@
       "sentAt": "2026-11-30T13:35:06.576Z",
       "externalLink": "https://www.facebook.com/122123202141501800/posts/122125385565501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-30T13:36:12.032Z",
+      "metricsUpdatedAt": "2026-12-01T10:03:33.798Z",
       "metrics": [
         {
           "type": "reactions",
@@ -88,12 +88,12 @@
         },
         {
           "type": "impressions",
-          "value": 0,
+          "value": 3,
           "unit": "count"
         },
         {
           "type": "reach",
-          "value": 0,
+          "value": 1,
           "unit": "count"
         },
         {
@@ -121,8 +121,49 @@
       "sentAt": "2026-11-30T19:15:44.324Z",
       "externalLink": "https://www.instagram.com/p/DgYIh6HDwKF/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-29T20:12:39.844Z",
-      "metrics": null,
+      "metricsUpdatedAt": "2026-12-01T09:48:06.413Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "views",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "saves",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "follows",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
       "error": null
     },
     "4cf84cff3b32d6b43af97ccd80612e269b7b3fd0f4d6bf2cbd74116df24e5db1": {
@@ -137,7 +178,7 @@
       "sentAt": "2026-11-30T19:35:07.078Z",
       "externalLink": "https://www.facebook.com/122123202141501800/posts/122125476387501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-30T19:36:09.894Z",
+      "metricsUpdatedAt": "2026-12-01T10:03:33.798Z",
       "metrics": [
         {
           "type": "reactions",
@@ -181,31 +222,72 @@
       "queue_id": "week20261130_03",
       "family": "emberglow",
       "platform": "instagram",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-11-30T23:15:00.000Z",
       "id": "6b0c873829c771e720d36afb",
       "channelId": "6b0337c98541f09ecb681a8b",
       "text": "Which light stays on last?\n\nTry turning off the overhead light and leaving one bedside lamp on.",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-11-30T23:15:26.680Z",
+      "externalLink": "https://www.instagram.com/p/DgYj9Z1jPSA/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-29T20:12:40.423Z",
-      "metrics": null,
+      "metricsUpdatedAt": "2026-12-01T09:48:06.413Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "views",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "saves",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "follows",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
       "error": null
     },
     "4af5791b137d2f1cf6acc712d4ab46c5c9b3b6df609884a77cffa27042a9e11e": {
       "queue_id": "week20261130_03",
       "family": "emberglow",
       "platform": "facebook",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-11-30T23:35:00.000Z",
       "id": "6b0c8738fdca5b4894fce3f8",
       "channelId": "6b033c308541f09ecb6897b8",
       "text": "Which light stays on last?\n\nTry turning off the overhead light and leaving one bedside lamp on.",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-11-30T23:35:08.443Z",
+      "externalLink": "https://www.facebook.com/122123202141501800/posts/122125521843501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-29T20:12:40.607Z",
+      "metricsUpdatedAt": "2026-12-01T10:03:33.798Z",
       "metrics": [
         {
           "type": "reactions",
@@ -249,31 +331,72 @@
       "queue_id": "week20261130_04",
       "family": "none",
       "platform": "instagram",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-01T02:15:00.000Z",
       "id": "6b0c87383e3c740122e1f85f",
       "channelId": "6b0337c98541f09ecb681a8b",
       "text": "A stopping point for tonight\n\nWrite down the first thing you need to do tomorrow. Then close the notebook.",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-01T02:15:25.564Z",
+      "externalLink": "https://www.instagram.com/p/DgY4jebDE0-/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-29T20:12:40.886Z",
-      "metrics": null,
+      "metricsUpdatedAt": "2026-12-01T09:48:06.413Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "views",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "saves",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "follows",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
       "error": null
     },
     "80a79e84c2d3d3ec8663574a416176719bbbd368dca03355dea1fcacfcd5c9ae": {
       "queue_id": "week20261130_04",
       "family": "none",
       "platform": "facebook",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-01T02:35:00.000Z",
       "id": "6b0c87397409e3e862aad660",
       "channelId": "6b033c308541f09ecb6897b8",
       "text": "A stopping point for tonight\n\nWrite down the first thing you need to do tomorrow. Then close the notebook.",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-01T02:35:05.898Z",
+      "externalLink": "https://www.facebook.com/122123202141501800/posts/122125554921501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-11-29T20:12:41.063Z",
+      "metricsUpdatedAt": "2026-12-01T10:03:33.798Z",
       "metrics": [
         {
           "type": "reactions",
@@ -856,8 +979,144 @@
         }
       ],
       "error": null
+    },
+    "e6629e66c885e00b1435554ace57dd68df78e910f418b96611c12a7fcfe7e2af": {
+      "queue_id": "week20261130_13",
+      "family": "none",
+      "platform": "instagram",
+      "status": "scheduled",
+      "dueAt": "2026-12-03T13:15:00.000Z",
+      "id": "6b0eb39302f4dec4ec3d7cff",
+      "channelId": "6b0337c98541f09ecb681a8b",
+      "text": "What do you reach for before your phone?\n\nTry leaving a book or notebook where you normally charge it.",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-12-01T11:46:27.209Z",
+      "metrics": null,
+      "error": null
+    },
+    "5c97bd1e787c1042b64afe7b7148fbb4ceb8ed6e41caff51de42911650404f5e": {
+      "queue_id": "week20261130_13",
+      "family": "none",
+      "platform": "facebook",
+      "status": "scheduled",
+      "dueAt": "2026-12-03T13:35:00.000Z",
+      "id": "6b0eb39302f4dec4ec3d7d2a",
+      "channelId": "6b033c308541f09ecb6897b8",
+      "text": "What do you reach for before your phone?\n\nTry leaving a book or notebook where you normally charge it.",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-12-01T11:46:27.462Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "impressions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "clicks",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
+      "error": null
+    },
+    "d7318256807250d7328acaf4a836895c015af1a54013b2eb46f05ea04d16e470": {
+      "queue_id": "week20261130_14",
+      "family": "hushwave",
+      "platform": "instagram",
+      "status": "scheduled",
+      "dueAt": "2026-12-03T19:15:00.000Z",
+      "id": "6b0eb39473104974df47134a",
+      "channelId": "6b0337c98541f09ecb681a8b",
+      "text": "The speaker goes under the pillow\n\nHushWave is designed for under-pillow listening. Start at a low volume and adjust to taste.",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-12-01T11:46:28.008Z",
+      "metrics": null,
+      "error": null
+    },
+    "6518c2df12daf43901bfffba9aeae0149c78249a52f4d91bcaf4cd9ddffc8d04": {
+      "queue_id": "week20261130_14",
+      "family": "hushwave",
+      "platform": "facebook",
+      "status": "scheduled",
+      "dueAt": "2026-12-03T19:35:00.000Z",
+      "id": "6b0eb39402f4dec4ec3d8043",
+      "channelId": "6b033c308541f09ecb6897b8",
+      "text": "The speaker goes under the pillow\n\nHushWave is designed for under-pillow listening. Start at a low volume and adjust to taste.",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-12-01T11:46:28.249Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "impressions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "clicks",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
+      "error": null
     }
   },
   "alerts": [],
-  "last_run_utc": "2026-11-30T21:24:19.276338+00:00"
+  "last_run_utc": "2026-12-01T11:46:26.425245+00:00"
 }
