@@ -12,7 +12,7 @@
       "sentAt": "2026-11-30T13:15:43.604Z",
       "externalLink": "https://www.instagram.com/p/DgXfVKBFhgT/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T07:48:40.818Z",
+      "metricsUpdatedAt": "2026-12-04T06:49:01.824Z",
       "metrics": [
         {
           "type": "reactions",
@@ -69,7 +69,7 @@
       "sentAt": "2026-11-30T13:35:06.576Z",
       "externalLink": "https://www.facebook.com/122123202141501800/posts/122125385565501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T08:03:54.835Z",
+      "metricsUpdatedAt": "2026-12-04T07:04:04.788Z",
       "metrics": [
         {
           "type": "reactions",
@@ -121,7 +121,7 @@
       "sentAt": "2026-11-30T19:15:44.324Z",
       "externalLink": "https://www.instagram.com/p/DgYIh6HDwKF/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T07:48:40.818Z",
+      "metricsUpdatedAt": "2026-12-04T06:49:01.824Z",
       "metrics": [
         {
           "type": "reactions",
@@ -178,7 +178,7 @@
       "sentAt": "2026-11-30T19:35:07.078Z",
       "externalLink": "https://www.facebook.com/122123202141501800/posts/122125476387501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T08:03:54.835Z",
+      "metricsUpdatedAt": "2026-12-04T07:04:04.788Z",
       "metrics": [
         {
           "type": "reactions",
@@ -230,7 +230,7 @@
       "sentAt": "2026-11-30T23:15:26.680Z",
       "externalLink": "https://www.instagram.com/p/DgYj9Z1jPSA/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T07:48:40.818Z",
+      "metricsUpdatedAt": "2026-12-04T06:49:01.824Z",
       "metrics": [
         {
           "type": "reactions",
@@ -287,7 +287,7 @@
       "sentAt": "2026-11-30T23:35:08.443Z",
       "externalLink": "https://www.facebook.com/122123202141501800/posts/122125521843501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T08:03:54.835Z",
+      "metricsUpdatedAt": "2026-12-04T07:04:04.788Z",
       "metrics": [
         {
           "type": "reactions",
@@ -339,7 +339,7 @@
       "sentAt": "2026-12-01T02:15:25.564Z",
       "externalLink": "https://www.instagram.com/p/DgY4jebDE0-/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T07:48:40.818Z",
+      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
       "metrics": [
         {
           "type": "reactions",
@@ -396,7 +396,7 @@
       "sentAt": "2026-12-01T02:35:05.898Z",
       "externalLink": "https://www.facebook.com/122123202141501800/posts/122125554921501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T08:03:54.834Z",
+      "metricsUpdatedAt": "2026-12-04T07:04:04.788Z",
       "metrics": [
         {
           "type": "reactions",
@@ -448,7 +448,7 @@
       "sentAt": "2026-12-01T13:15:34.673Z",
       "externalLink": "https://www.instagram.com/p/DgaEGj6jdaN/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T07:48:40.818Z",
+      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
       "metrics": [
         {
           "type": "reactions",
@@ -505,7 +505,7 @@
       "sentAt": "2026-12-01T13:35:08.537Z",
       "externalLink": "https://www.facebook.com/122123202141501800/posts/122125663863501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T08:03:54.834Z",
+      "metricsUpdatedAt": "2026-12-04T07:04:04.788Z",
       "metrics": [
         {
           "type": "reactions",
@@ -557,7 +557,7 @@
       "sentAt": "2026-12-01T19:15:50.884Z",
       "externalLink": "https://www.instagram.com/p/DgatU7mjETb/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T07:48:40.818Z",
+      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
       "metrics": [
         {
           "type": "reactions",
@@ -614,7 +614,7 @@
       "sentAt": "2026-12-01T19:35:10.165Z",
       "externalLink": "https://www.facebook.com/122123202141501800/posts/122125736637501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T08:03:54.834Z",
+      "metricsUpdatedAt": "2026-12-04T07:04:04.788Z",
       "metrics": [
         {
           "type": "reactions",
@@ -633,7 +633,7 @@
         },
         {
           "type": "impressions",
-          "value": 1,
+          "value": 3,
           "unit": "count"
         },
         {
@@ -666,7 +666,7 @@
       "sentAt": "2026-12-01T23:15:35.233Z",
       "externalLink": "https://www.instagram.com/p/DgbIxH5jYAT/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T07:48:40.818Z",
+      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
       "metrics": [
         {
           "type": "reactions",
@@ -723,7 +723,7 @@
       "sentAt": "2026-12-01T23:35:04.586Z",
       "externalLink": "https://www.facebook.com/122123202141501800/posts/122125779147501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T08:03:54.834Z",
+      "metricsUpdatedAt": "2026-12-04T07:04:04.788Z",
       "metrics": [
         {
           "type": "reactions",
@@ -775,7 +775,7 @@
       "sentAt": "2026-12-02T02:15:15.088Z",
       "externalLink": "https://www.instagram.com/p/DgbdVDRjFRv/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T07:48:40.818Z",
+      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
       "metrics": [
         {
           "type": "reactions",
@@ -832,7 +832,7 @@
       "sentAt": "2026-12-02T02:35:11.403Z",
       "externalLink": "https://www.facebook.com/122123202141501800/posts/122125801443501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T08:03:54.834Z",
+      "metricsUpdatedAt": "2026-12-04T07:04:04.788Z",
       "metrics": [
         {
           "type": "reactions",
@@ -884,7 +884,7 @@
       "sentAt": "2026-12-02T13:15:38.740Z",
       "externalLink": "https://www.instagram.com/p/Dgco6OdmuF3/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T07:48:40.818Z",
+      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
       "metrics": [
         {
           "type": "reactions",
@@ -941,7 +941,7 @@
       "sentAt": "2026-12-02T13:35:09.352Z",
       "externalLink": "https://www.facebook.com/122123202141501800/posts/122125946403501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T08:03:54.834Z",
+      "metricsUpdatedAt": "2026-12-04T07:04:04.788Z",
       "metrics": [
         {
           "type": "reactions",
@@ -993,7 +993,7 @@
       "sentAt": "2026-12-02T19:15:56.928Z",
       "externalLink": "https://www.instagram.com/p/DgdSGskjKdB/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T07:48:40.817Z",
+      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1050,7 +1050,7 @@
       "sentAt": "2026-12-02T19:35:08.369Z",
       "externalLink": "https://www.facebook.com/122123202141501800/posts/122126002941501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T08:03:54.834Z",
+      "metricsUpdatedAt": "2026-12-04T07:04:04.788Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1102,7 +1102,7 @@
       "sentAt": "2026-12-02T23:15:29.474Z",
       "externalLink": "https://www.instagram.com/p/Dgdtjl-DHxz/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T07:48:40.817Z",
+      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1159,7 +1159,7 @@
       "sentAt": "2026-12-02T23:35:07.903Z",
       "externalLink": "https://www.facebook.com/122123202141501800/posts/122126039769501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T08:03:54.834Z",
+      "metricsUpdatedAt": "2026-12-04T07:04:04.788Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1211,7 +1211,7 @@
       "sentAt": "2026-12-03T02:15:27.748Z",
       "externalLink": "https://www.instagram.com/p/DgeCJhUDPIR/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T07:48:40.817Z",
+      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1268,7 +1268,7 @@
       "sentAt": "2026-12-03T02:35:06.829Z",
       "externalLink": "https://www.facebook.com/122123202141501800/posts/122126057133501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T08:03:54.834Z",
+      "metricsUpdatedAt": "2026-12-04T07:04:04.788Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1320,8 +1320,49 @@
       "sentAt": "2026-12-03T13:15:45.510Z",
       "externalLink": "https://www.instagram.com/p/DgfNslRjfx-/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-01T11:46:27.209Z",
-      "metrics": null,
+      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "views",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "saves",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "follows",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
       "error": null
     },
     "5c97bd1e787c1042b64afe7b7148fbb4ceb8ed6e41caff51de42911650404f5e": {
@@ -1336,7 +1377,7 @@
       "sentAt": "2026-12-03T13:35:10.496Z",
       "externalLink": "https://www.facebook.com/122123202141501800/posts/122126161125501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-03T13:36:15.372Z",
+      "metricsUpdatedAt": "2026-12-04T07:04:04.788Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1355,12 +1396,12 @@
         },
         {
           "type": "impressions",
-          "value": 0,
+          "value": 1,
           "unit": "count"
         },
         {
           "type": "reach",
-          "value": 0,
+          "value": 1,
           "unit": "count"
         },
         {
@@ -1380,31 +1421,72 @@
       "queue_id": "week20261130_14",
       "family": "hushwave",
       "platform": "instagram",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-03T19:15:00.000Z",
       "id": "6b0eb39473104974df47134a",
       "channelId": "6b0337c98541f09ecb681a8b",
       "text": "The speaker goes under the pillow\n\nHushWave is designed for under-pillow listening. Start at a low volume and adjust to taste.",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-03T19:15:54.652Z",
+      "externalLink": "https://www.instagram.com/p/Dgf27nMjUEL/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-01T11:46:28.008Z",
-      "metrics": null,
+      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "views",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "saves",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "follows",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
       "error": null
     },
     "6518c2df12daf43901bfffba9aeae0149c78249a52f4d91bcaf4cd9ddffc8d04": {
       "queue_id": "week20261130_14",
       "family": "hushwave",
       "platform": "facebook",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-03T19:35:00.000Z",
       "id": "6b0eb39402f4dec4ec3d8043",
       "channelId": "6b033c308541f09ecb6897b8",
       "text": "The speaker goes under the pillow\n\nHushWave is designed for under-pillow listening. Start at a low volume and adjust to taste.",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-03T19:35:08.633Z",
+      "externalLink": "https://www.facebook.com/122123202141501800/posts/122126230023501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-01T11:46:28.249Z",
+      "metricsUpdatedAt": "2026-12-04T07:04:04.788Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1423,12 +1505,12 @@
         },
         {
           "type": "impressions",
-          "value": 0,
+          "value": 2,
           "unit": "count"
         },
         {
           "type": "reach",
-          "value": 0,
+          "value": 1,
           "unit": "count"
         },
         {
@@ -1448,31 +1530,15 @@
       "queue_id": "week20261130_15",
       "family": "soothesight",
       "platform": "instagram",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-03T23:15:00.000Z",
       "id": "6b10227629901c9f7bf6830f",
       "channelId": "6b0337c98541f09ecb681a8b",
       "text": "Pink, white, or black?\n\nThose are the three S5 colour choices. Check that the product selector says S5 before ordering.",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-03T23:15:26.693Z",
+      "externalLink": "https://www.instagram.com/p/DggSVUMjY4t/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-02T13:51:50.329Z",
-      "metrics": null,
-      "error": null
-    },
-    "7b224bfdd499bfa157a4f0969388c2bf5d765bee8db74196899d0c12ec4f0efb": {
-      "queue_id": "week20261130_15",
-      "family": "soothesight",
-      "platform": "facebook",
-      "status": "scheduled",
-      "dueAt": "2026-12-03T23:35:00.000Z",
-      "id": "6b102276655d235170f31f37",
-      "channelId": "6b033c308541f09ecb6897b8",
-      "text": "Pink, white, or black?\n\nThose are the three S5 colour choices. Check that the product selector says S5 before ordering.",
-      "sentAt": null,
-      "externalLink": null,
-      "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-02T13:51:50.564Z",
+      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1490,13 +1556,70 @@
           "unit": "percentage"
         },
         {
-          "type": "impressions",
+          "type": "views",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "saves",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "follows",
           "value": 0,
           "unit": "count"
         },
         {
           "type": "reach",
           "value": 0,
+          "unit": "count"
+        }
+      ],
+      "error": null
+    },
+    "7b224bfdd499bfa157a4f0969388c2bf5d765bee8db74196899d0c12ec4f0efb": {
+      "queue_id": "week20261130_15",
+      "family": "soothesight",
+      "platform": "facebook",
+      "status": "sent",
+      "dueAt": "2026-12-03T23:35:00.000Z",
+      "id": "6b102276655d235170f31f37",
+      "channelId": "6b033c308541f09ecb6897b8",
+      "text": "Pink, white, or black?\n\nThose are the three S5 colour choices. Check that the product selector says S5 before ordering.",
+      "sentAt": "2026-12-03T23:35:05.351Z",
+      "externalLink": "https://www.facebook.com/122123202141501800/posts/122126267145501800",
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-12-04T07:04:04.788Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 1,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 100,
+          "unit": "percentage"
+        },
+        {
+          "type": "impressions",
+          "value": 1,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 1,
           "unit": "count"
         },
         {
@@ -1516,31 +1639,72 @@
       "queue_id": "week20261130_16",
       "family": "none",
       "platform": "instagram",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-04T02:15:00.000Z",
       "id": "6b10227603f7dad14f0e2bcd",
       "channelId": "6b0337c98541f09ecb681a8b",
       "text": "What is on your wind-down playlist?\n\nOne familiar track is enough to start. Which track goes first?",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-04T02:15:18.103Z",
+      "externalLink": "https://www.instagram.com/p/Dggm7Zijbaw/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-02T13:51:50.958Z",
-      "metrics": null,
+      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "views",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "saves",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "follows",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
       "error": null
     },
     "4b7b2002e64da5977003456284ec01968a9e529a03038e6cab3db04ca3901ae6": {
       "queue_id": "week20261130_16",
       "family": "none",
       "platform": "facebook",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-04T02:35:00.000Z",
       "id": "6b102277f4880db4f6215ec1",
       "channelId": "6b033c308541f09ecb6897b8",
       "text": "What is on your wind-down playlist?\n\nOne familiar track is enough to start. Which track goes first?",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-04T02:35:04.557Z",
+      "externalLink": "https://www.facebook.com/122123202141501800/posts/122126284305501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-02T13:51:51.249Z",
+      "metricsUpdatedAt": "2026-12-04T07:04:04.788Z",
       "metrics": [
         {
           "type": "reactions",
@@ -2055,8 +2219,212 @@
         }
       ],
       "error": null
+    },
+    "0a2c713c860c52fa5b8ad3c175d67dba37422a18506edab6665b21be9219b9e7": {
+      "queue_id": "week20261130_24",
+      "family": "none",
+      "platform": "instagram",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T02:15:00.000Z",
+      "id": "6b12a4a8cb86ad79094896ce",
+      "channelId": "6b0337c98541f09ecb681a8b",
+      "text": "Write down the page number\n\nIf you always lose your place, put a spare bookmark right where you read.",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-12-04T11:31:52.821Z",
+      "metrics": null,
+      "error": null
+    },
+    "d56fdc343a3e559ceb623b66dd84df1ba27346e428433e2b408ce28802d29f07": {
+      "queue_id": "week20261130_24",
+      "family": "none",
+      "platform": "facebook",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T02:35:00.000Z",
+      "id": "6b12a4a91aff23c60e69b3a5",
+      "channelId": "6b033c308541f09ecb6897b8",
+      "text": "Write down the page number\n\nIf you always lose your place, put a spare bookmark right where you read.",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-12-04T11:31:53.362Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "impressions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "clicks",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
+      "error": null
+    },
+    "0d4eb31aa4998d45d76bfc22555820d766812651f0daa1a56587619759a0327e": {
+      "queue_id": "week20261130_25",
+      "family": "none",
+      "platform": "instagram",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T13:15:00.000Z",
+      "id": "6b12a4a9c9d39a7dab309cde",
+      "channelId": "6b0337c98541f09ecb681a8b",
+      "text": "The five-minute nightstand reset\n\nPut away the loose cables, return the finished book, and leave something you want to read.",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-12-04T11:31:53.908Z",
+      "metrics": null,
+      "error": null
+    },
+    "1f1f2a02893cc159af3cfeb99f5c6bc7cdaf6559d7470a5fff0f30687f3005a7": {
+      "queue_id": "week20261130_25",
+      "family": "none",
+      "platform": "facebook",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T13:35:00.000Z",
+      "id": "6b12a4aa1aff23c60e69b415",
+      "channelId": "6b033c308541f09ecb6897b8",
+      "text": "The five-minute nightstand reset\n\nPut away the loose cables, return the finished book, and leave something you want to read.",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-12-04T11:31:54.198Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "impressions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "clicks",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
+      "error": null
+    },
+    "a3da90f751f6927e0113306f4f47b5059e3a56f76e74db51af1d646600e5217e": {
+      "queue_id": "week20261130_26",
+      "family": "easeknead",
+      "platform": "instagram",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T19:15:00.000Z",
+      "id": "6b12a4aa1aff23c60e69b463",
+      "channelId": "6b0337c98541f09ecb681a8b",
+      "text": "Where would you keep it?\n\nEaseKnead is rechargeable and handheld, so you can keep it near the sofa or bedside.",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-12-04T11:31:54.743Z",
+      "metrics": null,
+      "error": null
+    },
+    "03260e480f6f434cd9960f0a71172239afb6a8021ac91e4e0f24d1fec2fe194f": {
+      "queue_id": "week20261130_26",
+      "family": "easeknead",
+      "platform": "facebook",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T19:35:00.000Z",
+      "id": "6b12a4ab1aff23c60e69b49e",
+      "channelId": "6b033c308541f09ecb6897b8",
+      "text": "Where would you keep it?\n\nEaseKnead is rechargeable and handheld, so you can keep it near the sofa or bedside.",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-12-04T11:31:55.103Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "impressions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "clicks",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
+      "error": null
     }
   },
   "alerts": [],
-  "last_run_utc": "2026-12-03T18:08:46.106679+00:00"
+  "last_run_utc": "2026-12-04T11:31:51.037197+00:00"
 }
