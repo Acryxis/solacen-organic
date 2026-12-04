@@ -12,7 +12,7 @@
       "sentAt": "2026-11-30T13:15:43.604Z",
       "externalLink": "https://www.instagram.com/p/DgXfVKBFhgT/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-04T06:49:01.824Z",
+      "metricsUpdatedAt": "2026-12-04T18:57:22.032Z",
       "metrics": [
         {
           "type": "reactions",
@@ -121,7 +121,7 @@
       "sentAt": "2026-11-30T19:15:44.324Z",
       "externalLink": "https://www.instagram.com/p/DgYIh6HDwKF/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-04T06:49:01.824Z",
+      "metricsUpdatedAt": "2026-12-04T18:57:22.065Z",
       "metrics": [
         {
           "type": "reactions",
@@ -230,7 +230,7 @@
       "sentAt": "2026-11-30T23:15:26.680Z",
       "externalLink": "https://www.instagram.com/p/DgYj9Z1jPSA/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-04T06:49:01.824Z",
+      "metricsUpdatedAt": "2026-12-04T18:57:22.038Z",
       "metrics": [
         {
           "type": "reactions",
@@ -339,7 +339,7 @@
       "sentAt": "2026-12-01T02:15:25.564Z",
       "externalLink": "https://www.instagram.com/p/DgY4jebDE0-/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
+      "metricsUpdatedAt": "2026-12-04T18:57:22.023Z",
       "metrics": [
         {
           "type": "reactions",
@@ -448,7 +448,7 @@
       "sentAt": "2026-12-01T13:15:34.673Z",
       "externalLink": "https://www.instagram.com/p/DgaEGj6jdaN/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
+      "metricsUpdatedAt": "2026-12-04T18:57:22.016Z",
       "metrics": [
         {
           "type": "reactions",
@@ -557,7 +557,7 @@
       "sentAt": "2026-12-01T19:15:50.884Z",
       "externalLink": "https://www.instagram.com/p/DgatU7mjETb/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
+      "metricsUpdatedAt": "2026-12-04T18:57:22.013Z",
       "metrics": [
         {
           "type": "reactions",
@@ -666,7 +666,7 @@
       "sentAt": "2026-12-01T23:15:35.233Z",
       "externalLink": "https://www.instagram.com/p/DgbIxH5jYAT/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
+      "metricsUpdatedAt": "2026-12-04T18:57:22.069Z",
       "metrics": [
         {
           "type": "reactions",
@@ -775,7 +775,7 @@
       "sentAt": "2026-12-02T02:15:15.088Z",
       "externalLink": "https://www.instagram.com/p/DgbdVDRjFRv/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
+      "metricsUpdatedAt": "2026-12-04T18:57:22.047Z",
       "metrics": [
         {
           "type": "reactions",
@@ -884,7 +884,7 @@
       "sentAt": "2026-12-02T13:15:38.740Z",
       "externalLink": "https://www.instagram.com/p/Dgco6OdmuF3/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
+      "metricsUpdatedAt": "2026-12-04T18:57:22.044Z",
       "metrics": [
         {
           "type": "reactions",
@@ -993,7 +993,7 @@
       "sentAt": "2026-12-02T19:15:56.928Z",
       "externalLink": "https://www.instagram.com/p/DgdSGskjKdB/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
+      "metricsUpdatedAt": "2026-12-04T18:57:22.041Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1102,7 +1102,7 @@
       "sentAt": "2026-12-02T23:15:29.474Z",
       "externalLink": "https://www.instagram.com/p/Dgdtjl-DHxz/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
+      "metricsUpdatedAt": "2026-12-04T18:57:22.034Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1121,7 +1121,7 @@
         },
         {
           "type": "views",
-          "value": 0,
+          "value": 1,
           "unit": "count"
         },
         {
@@ -1141,7 +1141,7 @@
         },
         {
           "type": "reach",
-          "value": 0,
+          "value": 1,
           "unit": "count"
         }
       ],
@@ -1211,7 +1211,7 @@
       "sentAt": "2026-12-03T02:15:27.748Z",
       "externalLink": "https://www.instagram.com/p/DgeCJhUDPIR/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
+      "metricsUpdatedAt": "2026-12-04T18:57:22.018Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1230,7 +1230,7 @@
         },
         {
           "type": "views",
-          "value": 0,
+          "value": 1,
           "unit": "count"
         },
         {
@@ -1250,7 +1250,7 @@
         },
         {
           "type": "reach",
-          "value": 0,
+          "value": 1,
           "unit": "count"
         }
       ],
@@ -1320,7 +1320,7 @@
       "sentAt": "2026-12-03T13:15:45.510Z",
       "externalLink": "https://www.instagram.com/p/DgfNslRjfx-/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
+      "metricsUpdatedAt": "2026-12-04T18:57:22.067Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1339,7 +1339,7 @@
         },
         {
           "type": "views",
-          "value": 0,
+          "value": 1,
           "unit": "count"
         },
         {
@@ -1359,7 +1359,7 @@
         },
         {
           "type": "reach",
-          "value": 0,
+          "value": 1,
           "unit": "count"
         }
       ],
@@ -1429,7 +1429,7 @@
       "sentAt": "2026-12-03T19:15:54.652Z",
       "externalLink": "https://www.instagram.com/p/Dgf27nMjUEL/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
+      "metricsUpdatedAt": "2026-12-04T18:57:22.039Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1448,7 +1448,7 @@
         },
         {
           "type": "views",
-          "value": 0,
+          "value": 2,
           "unit": "count"
         },
         {
@@ -1468,7 +1468,7 @@
         },
         {
           "type": "reach",
-          "value": 0,
+          "value": 1,
           "unit": "count"
         }
       ],
@@ -1538,7 +1538,7 @@
       "sentAt": "2026-12-03T23:15:26.693Z",
       "externalLink": "https://www.instagram.com/p/DggSVUMjY4t/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
+      "metricsUpdatedAt": "2026-12-04T18:57:22.042Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1557,7 +1557,7 @@
         },
         {
           "type": "views",
-          "value": 0,
+          "value": 1,
           "unit": "count"
         },
         {
@@ -1577,7 +1577,7 @@
         },
         {
           "type": "reach",
-          "value": 0,
+          "value": 1,
           "unit": "count"
         }
       ],
@@ -1647,7 +1647,7 @@
       "sentAt": "2026-12-04T02:15:18.103Z",
       "externalLink": "https://www.instagram.com/p/Dggm7Zijbaw/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-04T06:49:01.823Z",
+      "metricsUpdatedAt": "2026-12-04T18:57:22.031Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1666,7 +1666,7 @@
         },
         {
           "type": "views",
-          "value": 0,
+          "value": 1,
           "unit": "count"
         },
         {
@@ -1686,7 +1686,7 @@
         },
         {
           "type": "reach",
-          "value": 0,
+          "value": 1,
           "unit": "count"
         }
       ],
@@ -1748,31 +1748,72 @@
       "queue_id": "week20261130_17",
       "family": "none",
       "platform": "instagram",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-04T13:15:00.000Z",
       "id": "6b10227729901c9f7bf68381",
       "channelId": "6b0337c98541f09ecb681a8b",
       "text": "What stays in your bedside drawer?\n\nTry storing the little things you need at night in one spot.",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-04T13:15:33.095Z",
+      "externalLink": "https://www.instagram.com/p/Dghyd29DdMw/",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-02T13:51:51.621Z",
-      "metrics": null,
+      "metricsUpdatedAt": "2026-12-04T18:57:22.045Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "views",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "saves",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "follows",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
       "error": null
     },
     "7fb26a9920402f5a632a6f17147980e685a9206f389ddf3dee8358f9249526ba": {
       "queue_id": "week20261130_17",
       "family": "none",
       "platform": "facebook",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-04T13:35:00.000Z",
       "id": "6b102277cc8ed25fcf042ccc",
       "channelId": "6b033c308541f09ecb6897b8",
       "text": "What stays in your bedside drawer?\n\nTry storing the little things you need at night in one spot.",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-04T13:35:07.866Z",
+      "externalLink": "https://www.facebook.com/122123202141501800/posts/122126404131501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-02T13:51:51.884Z",
+      "metricsUpdatedAt": "2026-12-04T13:36:11.367Z",
       "metrics": [
         {
           "type": "reactions",
@@ -1816,13 +1857,13 @@
       "queue_id": "week20261130_18",
       "family": "quietweight",
       "platform": "instagram",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-04T19:15:00.000Z",
       "id": "6b10227803f7dad14f0e2c3a",
       "channelId": "6b0337c98541f09ecb681a8b",
       "text": "Prefer a gently weighted feel?\n\nQuietWeight is a weighted eye mask. Look at the shape and fit before choosing.",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-04T19:15:46.718Z",
+      "externalLink": "https://www.instagram.com/p/Dgibs94jSDE/",
       "schedulingType": "automatic",
       "metricsUpdatedAt": "2026-12-02T13:51:52.252Z",
       "metrics": null,
@@ -1832,15 +1873,15 @@
       "queue_id": "week20261130_18",
       "family": "quietweight",
       "platform": "facebook",
-      "status": "scheduled",
+      "status": "sent",
       "dueAt": "2026-12-04T19:35:00.000Z",
       "id": "6b10227803f7dad14f0e2c61",
       "channelId": "6b033c308541f09ecb6897b8",
       "text": "Prefer a gently weighted feel?\n\nQuietWeight is a weighted eye mask. Look at the shape and fit before choosing.",
-      "sentAt": null,
-      "externalLink": null,
+      "sentAt": "2026-12-04T19:35:09.490Z",
+      "externalLink": "https://www.facebook.com/122123202141501800/posts/122126475639501800",
       "schedulingType": "automatic",
-      "metricsUpdatedAt": "2026-12-02T13:51:52.501Z",
+      "metricsUpdatedAt": "2026-12-04T19:36:12.400Z",
       "metrics": [
         {
           "type": "reactions",
@@ -2423,8 +2464,144 @@
         }
       ],
       "error": null
+    },
+    "30ce4bf36913f29a58b5829cbab30036aaf0ebc879f9819fb505a1531f86a525": {
+      "queue_id": "week20261130_27",
+      "family": "hushwave",
+      "platform": "instagram",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T23:15:00.000Z",
+      "id": "6b134971eaa13026b61be696",
+      "channelId": "6b0337c98541f09ecb681a8b",
+      "text": "A bedtime soundtrack for one\n\nChoose a short track, place the speaker under your pillow, and adjust the volume to your liking.",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-12-04T23:14:57.871Z",
+      "metrics": null,
+      "error": null
+    },
+    "a61cb364985149e526adabf20c17f903b357f75b21d76f5dd29a3a02e2038e85": {
+      "queue_id": "week20261130_27",
+      "family": "hushwave",
+      "platform": "facebook",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T23:35:00.000Z",
+      "id": "6b134972791eaf0af22f4239",
+      "channelId": "6b033c308541f09ecb6897b8",
+      "text": "A bedtime soundtrack for one\n\nChoose a short track, place the speaker under your pillow, and adjust the volume to your liking.",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-12-04T23:14:58.144Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "impressions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "clicks",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
+      "error": null
+    },
+    "35b2a78e50c9f5549a029a6dcd1bd8724f5c15aaf772663695fd517ee3bfcad5": {
+      "queue_id": "week20261130_28",
+      "family": "none",
+      "platform": "instagram",
+      "status": "scheduled",
+      "dueAt": "2026-12-07T02:15:00.000Z",
+      "id": "6b134972553e4aa09cc9e0e0",
+      "channelId": "6b0337c98541f09ecb681a8b",
+      "text": "Pick one thing to try next week\n\nA light by the book, a shorter playlist, or the phone across the room. Which feels easiest?",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-12-04T23:14:58.734Z",
+      "metrics": null,
+      "error": null
+    },
+    "2d9993dbcfcbee6dbd93fa4e85de57bbbaaec3814a75a881ee5b0ae489e0e387": {
+      "queue_id": "week20261130_28",
+      "family": "none",
+      "platform": "facebook",
+      "status": "scheduled",
+      "dueAt": "2026-12-07T02:35:00.000Z",
+      "id": "6b134973eaa13026b61be77d",
+      "channelId": "6b033c308541f09ecb6897b8",
+      "text": "Pick one thing to try next week\n\nA light by the book, a shorter playlist, or the phone across the room. Which feels easiest?",
+      "sentAt": null,
+      "externalLink": null,
+      "schedulingType": "automatic",
+      "metricsUpdatedAt": "2026-12-04T23:14:59.046Z",
+      "metrics": [
+        {
+          "type": "reactions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "comments",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "engagementRate",
+          "value": 0,
+          "unit": "percentage"
+        },
+        {
+          "type": "impressions",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "reach",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "shares",
+          "value": 0,
+          "unit": "count"
+        },
+        {
+          "type": "clicks",
+          "value": 0,
+          "unit": "count"
+        }
+      ],
+      "error": null
     }
   },
   "alerts": [],
-  "last_run_utc": "2026-12-04T11:31:51.037197+00:00"
+  "last_run_utc": "2026-12-04T23:14:56.099006+00:00"
 }
